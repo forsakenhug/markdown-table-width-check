@@ -1,0 +1,9 @@
+{
+  "name": "markdown-table-width-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "marked": "18.0.11" }
+}
